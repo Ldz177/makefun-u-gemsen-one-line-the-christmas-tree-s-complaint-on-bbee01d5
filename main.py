@@ -1,17 +1,15 @@
-"""Write the Christmas tree's one-line complaint to /output/entry.txt."""
-
 import os
 
-LINE = (
-    "You hung your wishes on me for 24 nights; at 6:03, mine is simple: "
-    "please stop stepping on my skirt."
+ENTRY = (
+    "At 5:52 you plugged me in, gasped at my lights, then unplugged me for a "
+    "phone charger—apparently Christmas runs on 12% battery."
 )
 
 
-def main() -> None:
+def main():
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(LINE)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(ENTRY)
 
 
 if __name__ == "__main__":
